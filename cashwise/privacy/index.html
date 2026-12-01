@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cashwise Privacy Policy</title>
+<meta name="description" content="How the Cashwise Android app handles your data: what it stores on your phone, what each kind of backup contains, and what leaves your device only when you choose.">
+<link rel="canonical" href="https://fhfaisal.github.io/cashwise/privacy/">
+<style>
+  :root {
+    --bg: #fbfbfa; --fg: #1b2420; --muted: #55625b; --line: #dfe4e0;
+    --accent: #0b6e5a; --soft: #eef5f2; --warn-bg: #fdf3e3; --warn-line: #e4c58f;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #101513; --fg: #e6eee9; --muted: #a2b1a9; --line: #2a3632;
+      --accent: #58d3ac; --soft: #17211d; --warn-bg: #2a2212; --warn-line: #6b5527;
+      color-scheme: dark;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font: 17px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+    padding-top: 32px; padding-bottom: 64px;
+  }
+  main { max-width: 46rem; margin: 0 auto; }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 .4rem; text-wrap: balance; }
+  h2 { font-size: 1.35rem; margin: 2.4rem 0 .6rem; padding-top: .4rem; border-top: 1px solid var(--line); text-wrap: balance; }
+  h3 { font-size: 1.08rem; margin: 1.6rem 0 .4rem; }
+  p, ul, ol { margin: .7rem 0; }
+  ul, ol { padding-left: 1.4rem; }
+  li { margin: .35rem 0; }
+  a { color: var(--accent); overflow-wrap: anywhere; }
+  code { font: .9em ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; background: var(--soft); padding: .08em .35em; border-radius: 4px; }
+  .meta { color: var(--muted); margin: 0 0 1.4rem; }
+  .meta div { margin: .1rem 0; }
+  .box { background: var(--soft); border: 1px solid var(--line); border-radius: 10px; padding: .6rem 1rem; margin: 1rem 0; }
+  .box.warn { background: var(--warn-bg); border-color: var(--warn-line); }
+  nav.toc { background: var(--soft); border: 1px solid var(--line); border-radius: 10px; padding: .7rem 1rem; margin: 1.2rem 0; }
+  nav.toc ol { margin: .3rem 0; columns: 2 16rem; column-gap: 2rem; }
+  nav.toc li { margin: .15rem 0; }
+  .tablewrap { overflow-x: auto; margin: 1rem 0; border: 1px solid var(--line); border-radius: 10px; }
+  table { border-collapse: collapse; width: 100%; font-size: .95rem; min-width: 30rem; }
+  th, td { text-align: left; vertical-align: top; padding: .55rem .75rem; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: 600; }
+  tr:last-child td { border-bottom: 0; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Cashwise Privacy Policy</h1>
+<div class="meta">
+  <div><strong>Effective date:</strong> 1 December 2026</div>
+  <div><strong>App:</strong> Cashwise (Android), version 1.0</div>
+  <div><strong>Developer:</strong> Faisal Hasan</div>
+  <div><strong>Contact:</strong> <a href="mailto:faisalhasan.dev@gmail.com">faisalhasan.dev@gmail.com</a></div>
+</div>
+
+<nav class="toc" aria-label="Contents">
+  <strong>Contents</strong>
+  <ol>
+    <li><a href="#short">The short version</a></li>
+    <li><a href="#stores">What Cashwise stores on your phone</a></li>
+    <li><a href="#protection">How your data is protected, and where that protection stops</a></li>
+    <li><a href="#lock">App lock</a></li>
+    <li><a href="#notifications">Notifications</a></li>
+    <li><a href="#backups">Backups and exports</a></li>
+    <li><a href="#google">Google user data</a></li>
+    <li><a href="#network">Network access and permissions</a></li>
+    <li><a href="#deleting">Keeping and deleting your data</a></li>
+    <li><a href="#children">Children</a></li>
+    <li><a href="#changes">Changes to this policy</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ol>
+</nav>
+
+<h2 id="short">1. The short version</h2>
+<ul>
+  <li>Cashwise is a personal finance app. You type in your own accounts, wallets and transactions. It does not connect to your bank.</li>
+  <li>Your Cashwise data is stored on your phone. We do not run servers for Cashwise, and we do not receive your data.</li>
+  <li>You do not need an account with us to use Cashwise.</li>
+  <li>Cashwise does not include analytics, crash-reporting or advertising services.</li>
+  <li>Data leaves your phone only when <strong>you</strong> choose to: by signing in with Google to back up to your own Google Drive, or by saving a backup or export file to a place you pick. Sections 6 and 7 explain each one, including their limits.</li>
+</ul>
+
+<h2 id="stores">2. What Cashwise stores on your phone</h2>
+<p>Everything you enter, including:</p>
+<ul>
+  <li>accounts, wallets, opening balances and credit limits;</li>
+  <li>transactions, transfers, categories, notes, dates and amounts;</li>
+  <li>budgets, savings goals, debts (including the name you type for the person you lent to or borrowed from), instalment plans and recurring rules;</li>
+  <li>the names you type under "People" to label who a purchase was for or who sent you money (these are labels you type; Cashwise does not read your contacts);</li>
+  <li>your settings, such as your default currency label, theme and reminder times;</li>
+  <li>if you turn on the app lock, a salted hash of your PIN (never the PIN itself).</li>
+</ul>
+<p>Cashwise does not ask you to enter your name, email address, phone number or location. If you use Google Drive backup, it receives your Google account email address from Google sign-in (section 7).</p>
+
+<h2 id="protection">3. How your data is protected, and where that protection stops</h2>
+<p>Your Cashwise data exists in three different forms, and they are protected differently:</p>
+<ol>
+  <li><strong>The live database on your phone is encrypted at rest.</strong> The encryption key is generated on your phone and kept in your phone's secure storage, which is backed by the Android Keystore. The key is not stored in the database file. This protection does not extend beyond the phone. While Cashwise is running it can read your data like any app, and anyone who can unlock your phone can open Cashwise unless you have also set the Cashwise app lock (section 4).</li>
+  <li><strong>A manual backup ZIP is not encrypted and not password-protected.</strong> It is an unencrypted copy of your database (section 6.1).</li>
+  <li><strong>A Google Drive backup is encrypted before upload but is not end-to-end encrypted.</strong> The key comes from your Google account, not from a secret only you know (section 6.3).</li>
+</ol>
+<p>CSV and Excel exports are plain, unencrypted files (section 6.2).</p>
+
+<h2 id="lock">4. App lock</h2>
+<p>You can optionally set a PIN, and optionally unlock with your fingerprint or face. Cashwise stores only a salted hash of your PIN (bcrypt). Biometric unlock is handled by Android: Cashwise receives only a success or failure result, never your fingerprint or face data. If you forget your PIN there is no recovery; the only way back in is to erase your Cashwise data from within the app (Settings, Data Deletion), and then restore from a backup if you have one.</p>
+
+<h2 id="notifications">5. Notifications</h2>
+<p>Cashwise can send reminders (for example for budgets, debts, goals, recurring items and backups). They are created on your phone, not by a server. Reminder text is general (for example "One of your budgets is close to its limit") and does not include your amounts, wallet names or the names of people. You can turn reminders off in Settings.</p>
+
+<h2 id="backups">6. Backups and exports</h2>
+
+<h3 id="manual">6.1 Manual backup (ZIP file)</h3>
+<p>In Settings, Backup and Restore, you can create a backup as a <code>.zip</code> file. Cashwise gives the file to Android's "Save as" screen and you choose where it goes. Cashwise does not upload this file anywhere.</p>
+<div class="box warn">
+  <p><strong>This file is not encrypted or password-protected.</strong> It contains a readable copy of your whole Cashwise database: accounts, wallets, transactions, budgets, goals, debts, the names of people you recorded, your notes and settings, <strong>including the salted hash of your app-lock PIN if you set one, and the Google account email shown in Cloud Backup if you have signed in</strong>. Anyone who can open the file can read all of it. Keep it somewhere private, do not share it, and delete copies you no longer need.</p>
+</div>
+<p>You can restore this file on any phone. Restoring replaces the data currently in Cashwise.</p>
+
+<h3 id="exports">6.2 CSV and Excel exports</h3>
+<p>You can export your transactions as a CSV or Excel file and save it where you choose. These files are plain, unencrypted data. Anyone who can open them can read them. You can also import transactions from a CSV file you select.</p>
+
+<h3 id="drive">6.3 Google Drive backup (optional)</h3>
+<p>If you turn on Google Drive backup, you sign in with your Google account. Cashwise asks for access to its own hidden application-data folder in <strong>your</strong> Google Drive (the <code>drive.appdata</code> permission). It cannot see your other Drive files.</p>
+<ul>
+  <li>Cashwise stores one backup file in that folder. We do not receive it and have no access to it. We do not run a server that handles it.</li>
+  <li>The backup is encrypted on your phone before it is uploaded (AES-256-GCM). <strong>It is not end-to-end encrypted.</strong> The encryption key is derived from your Google account's ID, which is not a secret, instead of from a password that only you know. This means the backup does not protect your data from Google, or from anyone who has access to your Google account.</li>
+  <li>The backup file also contains the key to the Cashwise database on your phone, so that it can be restored on another phone. Because it is a copy of your database, it also contains the Google account email saved in the app.</li>
+  <li>You can choose to have Cashwise back up automatically when it opens. This is off by default.</li>
+  <li>You can delete the Drive backup at any time in the app (Settings, Backup and Restore, Cloud Backup, Delete cloud backup), and you can sign out of Cloud Backup there too.</li>
+</ul>
+<p>How Google handles your Drive and sign-in is governed by Google's own terms and privacy policy: <a href="https://policies.google.com/privacy" rel="noopener">https://policies.google.com/privacy</a></p>
+
+<h3 id="android-backup">6.4 Android's own backup is turned off</h3>
+<p>Cashwise tells Android not to include its data in Android's automatic backup or phone-to-phone transfer. This is because the database key cannot move between phones that way. When you move to a new phone, restore from a backup file or your Google Drive backup yourself.</p>
+
+<h2 id="google">7. Google user data</h2>
+<p>This section applies only if you use Google Drive backup.</p>
+<div class="tablewrap">
+<table>
+  <thead>
+    <tr><th>What Cashwise accesses</th><th>What it is used for</th><th>Where it is stored or sent</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Your Google account <strong>email address</strong> and <strong>account ID</strong>, from Google sign-in. Google's sign-in screen may also offer the app your basic profile; Cashwise does not read or keep your name or photo.</td>
+      <td>The email is shown as "signed in as ...". The account ID is used on your phone to derive the backup encryption key (section 6.3).</td>
+      <td>The email is saved on your phone, so it is also inside backups made from the database (sections 6.1 and 6.3). Neither is sent to us.</td>
+    </tr>
+    <tr>
+      <td>Access to Cashwise's own hidden application-data folder in your Google Drive (<code>drive.appdata</code>). It cannot see your other Drive files.</td>
+      <td>To store, read, replace and delete the one backup file, only when you back up or restore.</td>
+      <td>The backup file is stored in your own Drive. We do not receive it.</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+<p>Cashwise uses this information only to provide the backup and restore features you turn on. We do not transfer it to anyone, we have no server that receives it, and nobody at Cashwise can read your backup. You can delete the backup and sign out inside the app, and you can remove Cashwise's access at any time in your Google Account settings (<a href="https://myaccount.google.com/permissions" rel="noopener">https://myaccount.google.com/permissions</a>).</p>
+<p>Cashwise's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+<h2 id="network">8. Network access and permissions</h2>
+<p>Cashwise works without an internet connection. It uses the network only to talk to Google when you sign in or use Google Drive backup. It contains no other network features.</p>
+<p>Permissions Cashwise declares:</p>
+<div class="tablewrap">
+<table>
+  <thead><tr><th>Permission</th><th>Why</th></tr></thead>
+  <tbody>
+    <tr><td>Internet</td><td>Google sign-in and Google Drive backup (only if you use them).</td></tr>
+    <tr><td>Biometric / fingerprint</td><td>Optional fingerprint or face unlock for the app lock.</td></tr>
+    <tr><td>Notifications and vibration</td><td>Reminders you can turn off.</td></tr>
+    <tr><td>Receive boot completed</td><td>So reminders you scheduled still fire after the phone restarts.</td></tr>
+  </tbody>
+</table>
+</div>
+<p>Cashwise does not request access to your contacts, location, camera, microphone, photos or general file storage. Files you save or open are chosen through Android's file picker.</p>
+
+<h2 id="deleting">9. Keeping and deleting your data</h2>
+<ul>
+  <li><strong>On your phone:</strong> Settings, Data Deletion permanently erases everything Cashwise stores on the phone (accounts, wallets, transactions, budgets, goals, debts, rules, PIN and settings). It cannot be undone and does not make a backup first. Uninstalling Cashwise also removes its data from the phone.</li>
+  <li><strong>Google Drive backup:</strong> erased only when you use "Delete cloud backup" in the app, or delete the app's data in your Google account. Deleting your data on the phone does <strong>not</strong> delete the Drive backup.</li>
+  <li><strong>Files you saved:</strong> backup ZIP files and CSV or Excel exports are yours. Deleting your Cashwise data or uninstalling the app does <strong>not</strong> delete them. Delete them yourself.</li>
+  <li>We hold none of your Cashwise data, so there is nothing for us to delete on our side.</li>
+</ul>
+
+<h2 id="children">10. Children</h2>
+<p>Cashwise is not directed at children, and we do not knowingly collect information from children.</p>
+
+<h2 id="changes">11. Changes to this policy</h2>
+<p>If this policy changes we will update the effective date at the top of this policy and, for material changes, say so in the app's Google Play listing before the change applies.</p>
+
+<h2 id="contact">12. Contact</h2>
+<p>Questions about this policy: <a href="mailto:faisalhasan.dev@gmail.com">faisalhasan.dev@gmail.com</a></p>
+
+</main>
+</body>
+</html>
